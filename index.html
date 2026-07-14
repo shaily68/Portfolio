@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Edit meta description for SEO -->
+    <meta
+      name="description"
+      content="Portfolio website for Shaily Negi, a passionate BCA student and aspiring software developer experienced in Python,C++, AI, and Web Development."
+    />
+
+    <!-- Edit title -->
+    <title>Shaily Negi | Portfolio</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&family=Work+Sans:wght@400;800&display=swap"
+      as="style"
+      onload="this.onload=null;this.rel='stylesheet'"
+    />
+
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;900&family=Work+Sans:wght@400;800&display=swap"
+        rel="stylesheet"
+        type="text/css"
+      />
+    </noscript>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <ul class="nav-left">
+        <li><a href="#top">HOME</a></li>
+        <li><a href="#project">PROJECTS</a></li>
+      </ul>
+      <ul class="nav-right">
+        <li><a href="#about">ABOUT</a></li>
+        <li><a href="#resume">RESUME</a></li>
+        <li><a href="#contact">CONTACT</a></li>
+      </ul>
+    </nav>
+    <!-- End of Navigation -->
+
+    <!-- Home -->
+    <section class="center" id="top">
+      <main>
+        <!-- img and info container -->
+        <div class="img-info-container">
+          <!-- profile picture -->
+          <div class="img-container">
+            <img width="150" height="150" src="./asset/img/shaily.jpg" alt="pfp" />
+          </div>
+
+          <!-- info / the large text and social media -->
+          <div class="info-container">
+            <!-- svg/social media container -->
+            <div class="social-container">
+              <!-- GITHUB -->
+              <a href="https://github.com/shaily68" target="_blank">
+                <img width="24" height="24" src="./asset/svg/github.svg" alt="github" />
+              </a>
+
+              <!-- LINKEDIN -->
+              <a href="https://linkedin.com/in/shaily-negi-24a034306" target="_blank">
+                <img width="24" height="24" src="./asset/svg/linkedin.svg" alt="linkedin" />
+              </a>
+            </div>
+
+            <!-- name -->
+            <h1 style="margin-bottom: 15px;">Shaily Negi</h1>
+            <hr />
+          </div>
+        </div>
+
+        <p style="font-size: 18px;line-height: 1.8;text-align: justify;margin-top:20px ;font-weight: bold;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+          Hi! I’m Shaily, a passionate BCA student at Graphic Era Hill University.I love working on Software Development and AI-based projects.I am a quick learner with strong problem solving and teamwork abilities.I enjoy solving problems and love working with technologies like Python, C/C++,and Web Development tools!
+          I'm constantly learning and improving my skills.
+        </p>
+
+        <!-- Quote -->
+        <div class="quote-container">
+          <p>
+            <i>
+              You cannot use the word "possibility" without limitations <br />
+              - Master Higuchi
+            </i>
+          </p>
+        </div>
+      </main>
+    </section>
+    <!-- End of Home -->
+
+    <!-- Project Section -->
+    <section class="center">
+      <div id="project">
+        <h2>PROJECTS</h2>
+
+        <div class="project-container">
+          <!-- Project 1 -->
+          <div class="repository-container">
+            <div class="repository-head">
+              <a href="https://github.com/shaily68/AI_RESUME" target="_blank" rel="noopener noreferrer">
+                <h3>AI-Resume-Screening System</h3>
+              </a>
+              <a href="https://github.com/shaily68/AI_RESUME" target="_blank" rel="noopener noreferrer">
+                <img width="16" height="16" src="./asset/svg/external-link.svg" alt="external-link" />
+              </a>
+            </div>
+            <p style="font-size: 18px;line-height: 1.8;text-align: justify;margin-top:20px ;">
+              Developed an AI-powered resume screening application using Python, Flask, TF-IDF, and Cosine Similarity to analyze resumes against job descriptions. The system calculates a match score and helps streamline the candidate shortlisting process through a simple and user-friendly interface.
+            </p>
+            <div class="repository-language-used-container">
+              <span class="language-used">Python</span>
+              <span class="language-used">Flask</span>
+              <span class="language-used">MySQL</span>
+              <span class="language-used">HTML/CSS and Javascript</span>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="repository-container">
+            <div class="repository-head">
+              <a href="https://github.com/shaily68/A-Portfolio" target="_blank" rel="noopener noreferrer">
+                <h3>Personal Portfolio Website</h3>
+              </a>
+              <a href="https://github.com/shaily68/A-Portfolio" target="_blank" rel="noopener noreferrer">
+                <img width="16" height="16" src="./asset/svg/external-link.svg" alt="external-link" />
+              </a>
+            </div>
+            <p style="font-size: 18px;line-height: 1.8;text-align: justify;margin-top:20px ;">
+              Designed and developed a responsive personal portfolio website using HTML, CSS, and JavaScript. It showcases my skills, projects, and contact information in a clean and user-friendly interface. The website reflects my learning journey and technical abilities while providing easy navigation across different sections.
+            </p>
+            <div class="repository-language-used-container">
+              <span class="language-used">HTML</span>
+              <span class="language-used">CSS</span>
+              <span class="language-used">Javascript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="repository-container more-repo">
+          more at
+          <a href="https://github.com/shaily68?tab=repositories" target="_blank">
+            GITHUB <img src="./asset/svg/external-link.svg" alt="external-link" />
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- End of Project Section -->
+
+    <!-- About Section -->
+    <div class="center">
+      <div id="about">
+        <div class="about-img-container">
+          <img width="300" height="300" src="./asset/img/shaily.jpg" alt="pfp" />
+        </div>
+
+        <h2 class="gradient">Shaily Negi</h2>
+
+        <ul class="about-social-container">
+          <li>
+            <img src="./asset/svg/github.svg" alt="Github" />
+            <a href="https://github.com/shaily68">Github</a>
+          </li>
+          <li>
+            <img src="./asset/svg/mail.svg" alt="Mail" />
+            <a href="#">Mail</a>
+          </li>
+          <li>
+            <img src="./asset/svg/linkedin.svg" alt="LinkedIn" />
+            <a href="https://linkedin.com/in/shaily-negi-24a034306">LinkedIn</a>
+          </li>
+        </ul>
+
+        <p style="font-size: 22px; line-height: 1.8;text-align: justify;font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;margin: 20px 0;font-weight:500;">
+          Hi, I'm Shaily Negi, a BCA graduate with a strong interest in Technology, Research, and Problem-solving. My learning never stops—I'm especially focused on staying updated with modern technologies and sharpening my UI/UX design sense.
+          Music keeps me inspired and focused, and I'm always eager to learn, collaborate, and grow in the tech world. My goal is to become a skilled Software Developer, contributing to impactful and user-friendly solutions. <br />
+        </p>
+
+        <h3 style="font-size: 24px; margin-bottom: 15px;">Technical Skills / Tools</h3>
+        <ul class="skill" >
+          <li>Python</li>
+          <li>C++</li>
+          <li>HTML/CSS,Javascript</li>
+          <li>MySQL</li>
+          <li>MS Office</li>
+          <li>GitHub</li>
+        </ul>
+        <h3 style="font-size: 24px; margin-bottom: 15px;">Soft Skills</h3>
+        <ul class="skill" >
+          <li>Communication</li>
+          <li>Time Management</li>
+          <li>Quick Learner</li>
+          <li>TeamWork/Collaboration</li>
+        </ul>
+      </div>
+    </div>
+    <!-- End of About Section -->
+
+    <!-- Resume Section -->
+    <section class="center">
+      <div id="resume">
+        <h2>RESUME</h2>
+        <p>You can view or download my resume from the link below:</p>
+        <a
+          href="asset/ShailyNegi.pdf" download="Shaily_Negi.pdf"
+          target="_blank"
+          class="resume-btn"
+          style="display: inline-block; padding: 10px 20px; background-color: #4caf50; color: white; text-decoration: none; border-radius: 5px; margin-top: 10px;"
+          >Download Resume</a
+        >
+      </div>
+    </section>
+    <!-- End of Resume Section -->
+
+    <!-- Contact Section -->
+    <section class="center">
+      <div id="contact">
+        <h2>CONTACT</h2>
+        <p>Feel free to reach out for collaboration or just a friendly hello!</p>
+        <ul class="contact-info" style="list-style: none; padding-left: 0;">
+          <li><strong>Email:</strong> <img src="./asset/svg/mail.svg" alt="Mail" />
+            <a href="mailto:shailyyy20@gmail.com">shailyyy20@gmail.com</a></li>
+          <li><strong>Phone:</strong> +91-8279682753</li>
+          <li><strong>Location:</strong> Uttarakhand, India</li>
+        </ul>
+      </div>
+    </section>
+    <!-- End of Contact Section -->
+
+    <!-- Footer -->
+    <footer>
+      <p>
+        ©
+        <script>
+          document.write(new Date().getFullYear());
+        </script>
+        Built by <a href="https://github.com/shaily68">Shaily Negi</a>
+      </p>
+    </footer>
+
+    <script type="module" src="./script/event-effect.js"></script>
+    <script>
+      const toggle = document.getElementById("menu-toggle");
+      const navLeft = document.querySelector(".nav-left");
+      const navRight = document.querySelector(".nav-right");
+
+      toggle.addEventListener("click", () => {
+        navLeft.classList.toggle("show");
+        navRight.classList.toggle("show");
+      });
+    </script>
+  </body>
+</html>
